@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T11:08:10.541Z",
+  "updated": "2026-12-02T17:46:37.893Z",
   "series": {
     "mort30": {
       "id": "MORTGAGE30US",
@@ -20,18 +20,18 @@
     "sp500": {
       "id": "SP500",
       "note": "S&P 500, daily close",
-      "value": 7344.73,
-      "date": "2026-11-30",
-      "prev": 7297.49,
-      "change": 47.23999999999978
+      "value": 7404.2,
+      "date": "2026-12-01",
+      "prev": 7344.73,
+      "change": 59.470000000000255
     },
     "nasdaq": {
       "id": "NASDAQ100",
       "note": "Nasdaq-100, daily close",
-      "value": 27065.43,
-      "date": "2026-11-30",
-      "prev": 26726.39,
-      "change": 339.0400000000009
+      "value": 27523.77,
+      "date": "2026-12-01",
+      "prev": 27065.43,
+      "change": 458.34000000000015
     },
     "chicago": {
       "id": "CHXRSA",
