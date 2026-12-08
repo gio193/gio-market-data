@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T03:46:24.608Z",
+  "updated": "2026-12-08T07:50:55.338Z",
   "series": {
     "mort30": {
       "id": "MORTGAGE30US",
@@ -20,18 +20,18 @@
     "sp500": {
       "id": "SP500",
       "note": "S&P 500, daily close",
-      "value": 7405.98,
-      "date": "2026-12-03",
-      "prev": 7401.26,
-      "change": 4.719999999999345
+      "value": 7222.54,
+      "date": "2026-12-07",
+      "prev": 7297.07,
+      "change": -74.52999999999975
     },
     "nasdaq": {
       "id": "NASDAQ100",
       "note": "Nasdaq-100, daily close",
-      "value": 27610.99,
-      "date": "2026-12-03",
-      "prev": 27367.56,
-      "change": 243.4300000000003
+      "value": 26454.18,
+      "date": "2026-12-07",
+      "prev": 26895.39,
+      "change": -441.2099999999991
     },
     "chicago": {
       "id": "CHXRSA",
@@ -58,16 +58,16 @@
     "listings": {
       "id": "ACTLISCOUUS",
       "note": "Active listings (Realtor.com)",
-      "value": 1183520,
-      "date": "2026-10-01",
-      "yoy": 7.436943704355947
+      "value": 1161659,
+      "date": "2026-11-01",
+      "yoy": 8.158494051398746
     },
     "dom": {
       "id": "MEDDAYONMARUS",
       "note": "Median days on market (Realtor.com)",
-      "value": 63,
-      "date": "2026-10-01",
-      "yoy": 0
+      "value": 67,
+      "date": "2026-11-01",
+      "yoy": 4.6875
     },
     "car72": {
       "id": "RIFLPBCIANM72NM",
