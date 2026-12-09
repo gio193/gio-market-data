@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T07:50:55.338Z",
+  "updated": "2026-12-09T07:01:46.378Z",
   "series": {
     "mort30": {
       "id": "MORTGAGE30US",
@@ -28,10 +28,10 @@
     "nasdaq": {
       "id": "NASDAQ100",
       "note": "Nasdaq-100, daily close",
-      "value": 26454.18,
-      "date": "2026-12-07",
-      "prev": 26895.39,
-      "change": -441.2099999999991
+      "value": 26691.38,
+      "date": "2026-12-08",
+      "prev": 26454.18,
+      "change": 237.20000000000073
     },
     "chicago": {
       "id": "CHXRSA",
