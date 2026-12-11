@@ -1,37 +1,37 @@
 {
-  "updated": "2026-12-10T10:42:49.544Z",
+  "updated": "2026-12-11T11:43:58.828Z",
   "series": {
     "mort30": {
       "id": "MORTGAGE30US",
       "note": "Freddie Mac PMMS, weekly",
-      "value": 7.21,
-      "date": "2026-12-03",
+      "value": 7.23,
+      "date": "2026-12-10",
       "prev": 7.21,
-      "change": 0
+      "change": 0.020000000000000462
     },
     "mort15": {
       "id": "MORTGAGE15US",
       "note": "Freddie Mac PMMS, weekly",
-      "value": 6.5,
-      "date": "2026-12-03",
-      "prev": 6.54,
-      "change": -0.040000000000000036
+      "value": 6.51,
+      "date": "2026-12-10",
+      "prev": 6.5,
+      "change": 0.009999999999999787
     },
     "sp500": {
       "id": "SP500",
       "note": "S&P 500, daily close",
-      "value": 7257.08,
-      "date": "2026-12-08",
-      "prev": 7222.54,
-      "change": 34.539999999999964
+      "value": 7258.07,
+      "date": "2026-12-09",
+      "prev": 7257.08,
+      "change": 0.9899999999997817
     },
     "nasdaq": {
       "id": "NASDAQ100",
       "note": "Nasdaq-100, daily close",
-      "value": 26852.44,
-      "date": "2026-12-09",
-      "prev": 26691.38,
-      "change": 161.05999999999767
+      "value": 25980.12,
+      "date": "2026-12-10",
+      "prev": 26852.44,
+      "change": -872.3199999999997
     },
     "chicago": {
       "id": "CHXRSA",
