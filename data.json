@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T04:22:38.479Z",
+  "updated": "2026-12-30T02:56:49.859Z",
   "series": {
     "mort30": {
       "id": "MORTGAGE30US",
@@ -20,32 +20,32 @@
     "sp500": {
       "id": "SP500",
       "note": "S&P 500, daily close",
-      "value": 7430.93,
-      "date": "2026-12-24",
-      "prev": 7378.44,
-      "change": 52.49000000000069
+      "value": 7418.97,
+      "date": "2026-12-28",
+      "prev": 7430.93,
+      "change": -11.960000000000036
     },
     "nasdaq": {
       "id": "NASDAQ100",
       "note": "Nasdaq-100, daily close",
-      "value": 28003.51,
-      "date": "2026-12-24",
-      "prev": 27865.04,
-      "change": 138.46999999999753
+      "value": 27924.63,
+      "date": "2026-12-28",
+      "prev": 28003.51,
+      "change": -78.87999999999738
     },
     "chicago": {
       "id": "CHXRSA",
       "note": "S&P Cotality Case-Shiller Chicago",
-      "value": 236.1306657353,
-      "date": "2026-09-01",
-      "yoy": 6.868245481478352
+      "value": 236.8765045412,
+      "date": "2026-10-01",
+      "yoy": 6.565518155675298
     },
     "us": {
       "id": "CSUSHPINSA",
       "note": "S&P Cotality Case-Shiller U.S. National",
-      "value": 335.754,
-      "date": "2026-09-01",
-      "yoy": 2.0910553185537584
+      "value": 334.498,
+      "date": "2026-10-01",
+      "yoy": 1.9161570828344132
     },
     "sales": {
       "id": "EXHOSLUSM495S",
